@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScrubShot — Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: #070912;
+      color: #E2E8F0;
+      line-height: 1.7;
+      padding: 48px 20px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #0F172A;
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 18px;
+      padding: 42px 44px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.4);
+      color: #6EE7B7;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .updated {
+      color: #94A3B8;
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+    h2 {
+      font-size: 19px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-top: 28px;
+      margin-bottom: 10px;
+    }
+    p, li {
+      color: #CBD5E1;
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+    ul {
+      padding-left: 22px;
+      margin-bottom: 12px;
+    }
+    code {
+      background: rgba(99, 102, 241, 0.16);
+      color: #C7D2FE;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13.5px;
+    }
+    .summary-box {
+      background: rgba(79, 70, 229, 0.12);
+      border: 1px solid rgba(129, 140, 248, 0.35);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+      color: #E0E7FF;
+      font-size: 14.5px;
+    }
+    footer {
+      margin-top: 34px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(148, 163, 184, 0.16);
+      color: #94A3B8;
+      font-size: 13.5px;
+    }
+    a { color: #818CF8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">100% Local-First Architecture</span>
+    <h1>Privacy Policy — ScrubShot</h1>
+    <p class="updated">Last Updated: December 2026</p>
+
+    <div class="summary-box">
+      <strong>Short version:</strong> ScrubShot processes 100% of your screenshots, redactions, and edits locally inside your browser. We never upload, view, store, or sell your screenshots, sensitive text, or browsing history.
+    </div>
+
+    <h2>1. Screenshots, Redaction &amp; Image Data</h2>
+    <ul>
+      <li>All screenshots captured via ScrubShot (visible tab, selected element/area, or full-page capture) and all images pasted or uploaded into ScrubShot Studio are processed <strong>strictly locally on your device</strong> using built-in browser APIs and HTML5 Canvas.</li>
+      <li>The Smart Auto-Redact scanner runs locally in the active tab only when triggered by you, detects patterns locally, and passes only anonymous bounding-box coordinates and category labels (never raw text or secret values) to the editor canvas.</li>
+      <li>ScrubShot <strong>never uploads, transmits, logs, or stores</strong> your screenshots, annotations, or browsing history on any external server.</li>
+      <li>Temporary capture handoff data saved to <code>chrome.storage.local</code> is deleted immediately as soon as the ScrubShot Studio tab loads the image.</li>
+    </ul>
+
+    <h2>2. Pro Licensing &amp; Payment Verification</h2>
+    <ul>
+      <li>If you choose to purchase <strong>ScrubShot Pro</strong> and enter a license key, the Extension sends <strong>only</strong> your license key and product identifier directly over HTTPS to Gumroad (<code>https://api.gumroad.com/v2/licenses/verify</code>) solely to verify that the license key is valid. After activation, the Extension repeats this check about once a week (without counting an activation) so refunded or disabled keys stop working. If you are offline, Pro keeps working.</li>
+      <li>Payment details (credit card, PayPal, billing address, tax/VAT) are handled exclusively by Gumroad (our Merchant of Record) and are never seen or stored by ScrubShot.</li>
+      <li>Your verified Pro status and saved style presets are stored locally via <code>chrome.storage.sync</code> so they remain available across your signed-in browsers.</li>
+    </ul>
+
+    <h2>3. Analytics &amp; Third-Party Tracking</h2>
+    <p>ScrubShot contains <strong>zero third-party analytics, zero ads, zero telemetry, and zero tracking scripts</strong>.</p>
+
+    <h2>4. Browser Permissions Explained</h2>
+    <ul>
+      <li><code>activeTab</code> &amp; <code>scripting</code>: Activated strictly when you click the ScrubShot icon or press a capture keyboard shortcut to capture or scan the current tab.</li>
+      <li><code>storage</code>: Used for temporary local capture handoff, Pro license persistence, and user-created brand presets.</li>
+      <li><code>https://api.gumroad.com/*</code>: Used only to verify a ScrubShot Pro license key: when you click Activate, and a background status check about once a week while Pro is active. Only the license key and product identifier are sent.</li>
+    </ul>
+
+    <h2>5. Contact &amp; Support</h2>
+    <p>For privacy questions, refunds, or support requests, contact: <a href="mailto:jamalbadran.ee@gmail.com"><strong>jamalbadran.ee@gmail.com</strong></a></p>
+
+    <footer>
+      &copy; 2026 ScrubShot. Built for Microsoft Edge and Firefox.
+    </footer>
+  </main>
+</body>
+</html>
